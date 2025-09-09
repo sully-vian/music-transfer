@@ -14,3 +14,9 @@ Targeted platforms are:
 - Soundcloud
 - Amazon Music
 - Napster
+
+## Current state
+
+Inputting a song title and artist will return a list of matching songs from the music brainz database, along with their metadata.
+
+Very difficult to coordinate the different platforms APIs, especially with authentication. The music brainz API gives out way too many results for a given search, and it's hard to determine which one is the correct one.
